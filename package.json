@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
